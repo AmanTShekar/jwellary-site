@@ -1,0 +1,20 @@
+# Security Contact
+Contact: mailto:security@levor.com
+
+# Disclosure Policy
+Policy: https://levor.com/.well-known/security.txt
+
+# HackerOne / Bug Bounty (if applicable)
+# https://hackerone.com/levor
+
+# Encryption
+Encryption: https://keys.openpgp.org/search?q=security@levor.com
+
+# Languages
+Preferred-Languages: en
+
+# Canonical URL
+Canonical: https://levor.com/.well-known/security.txt
+
+# Expiry Date
+Expires: 2027-07-18T00:00:00.000Z
